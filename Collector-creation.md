@@ -1,0 +1,1 @@
+![A Method](file:///home/clotilde/Images/Pharo-Collectors/S%C3%A9lection_006.png)
