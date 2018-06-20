@@ -6,7 +6,7 @@ This wiki presents the installation and configuration of a collector and its use
 
 ### Installation
 
-We install a collector in the `messageSend` method of our bot class by right-clicking on the instance variable that we want to collect. A collector also can collect a temporary variable, the receiver or the resulting value of an expression.
+We install a collector in the `messagePosted:` method of our bot class. This method is called when a message is received from a Discord server. Who install the collector by right-clicking on the instance variable that we want to collect. A collector also can collect a temporary variable, the receiver or the resulting value of an expression.
 
 ![](https://github.com/ClotildeToullec/Collectors/blob/master/doc/wiki-pictures/Screenshot%2001.png)
 
