@@ -34,7 +34,7 @@ We also can add a meta data transformation. This allows the collection of a part
 
 The collect points inspector allows us to visualize the history of our expression evaluation.  It displays the times at which collections occurred. For each collection, the expression and its sub-expressions are shown. The developer can select every sub-expression and see its value and the corresponding collected meta data. 
 
-![](https://github.com/ClotildeToullec/Collectors/blob/master/doc/wiki-pictures/S%C3%A9lection_019.png)
+![](https://github.com/ClotildeToullec/Collectors/blob/master/doc/wiki-pictures/Sélection_019.png )
 
 It is also possible to inspect the value of this sub-expression.
 
