@@ -7,7 +7,7 @@ This wiki presents the installation and configuration of a collector and its use
 ### Installation
 We install a collector in the `messageSend` method of our bot class by right-clicking on the instance variable that we want to collect. A collector also can collect a temporary variable, the receiver or the resulting value of an expression.
 
-![](https://github.com/ClotildeToullec/Collectors/blob/master/doc/wiki-pictures/S%C3%A9lection_007.png)
+![](https://github.com/ClotildeToullec/Collectors/blob/master/doc/wiki-pictures/Screenshot%2001.png)
 
 On the collector installation, a configuration page pops up, allowing us to specify the use of our collector (see Configuration).
 Once the collector installed, the instrumented expression is highlighted and the collection history is accessible through a menu in the method margin. This menu also allows us to uninstall the collector.
