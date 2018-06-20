@@ -27,8 +27,6 @@ A collector can be specified through the configuration page of the collectors br
 
 We can add a condition, using the requested meta data, to determine whether or not an object should be collected. The conditions will be tested before any collection, and the object will not be collected unless all the conditions are true. In our case, we chose to collect the `message` instance variable only if the message is written in a particular channel. In order to do that, we request the `#value` meta data - which gives us access to the value of the message variable at collection time - and use it to compare the channel in which it was written with the channel we want to monitor.
 
-![](https://github.com/ClotildeToullec/Collectors/blob/master/doc/wiki-pictures/Screenshot-07.png)
-
 We also can add a meta data transformation. This allows the collection of a particular state of the meta data. In our example, we want to keep record of the message content and of its author ID.
 
 ### History
